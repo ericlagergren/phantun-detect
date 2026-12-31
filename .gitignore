@@ -1,0 +1,4 @@
+/phantun-detect
+*.test
+*.out
+*.prof
